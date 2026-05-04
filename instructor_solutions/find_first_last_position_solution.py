@@ -1,0 +1,17 @@
+def search_range(nums: list[int], target: int) -> list[int]:
+    def lower_bound(value: int) -> int:
+        left, right = 0, len(nums)
+        while left < right:
+            mid = (left + right) // 2
+            if nums[mid] < value:
+                left = mid + 1
+            else:
+                right = mid
+        return left
+
+    first = lower_bound(target)
+    if first == len(nums) or nums[first] != target:
+        return [-1, -1]
+
+    last = lower_bound(target + 1) - 1
+    return [first, last]
