@@ -7,10 +7,12 @@ function signature, examples, and constraints, without solution strategies or hi
 
 ## Problems
 
-1. Find First and Last Position of Element in Sorted Array
-2. The Number of Weak Characters in the Game
-3. Pin Column Allocator
-4. Validate 4x4 Sudoku Board
+Listed in approximate order of difficulty (easiest first):
+
+1. Validate 4x4 Sudoku Board (Easy)
+2. Compress a String (Easy-Medium)
+3. Find First and Last Position of Element in Sorted Array (Medium)
+4. Pin Column Allocator (Medium)
 
 ## Setup
 
@@ -31,5 +33,14 @@ or:
 bash scripts/test.sh
 ```
 
-The starter implementations in `src/` raise `NotImplementedError` until implemented.
-Reference implementations are kept separately in `instructor_solutions/`.
+## Workflow for the candidate
+
+1. Read the prompt for one problem in `problems/0N_*.md`.
+2. Implement the matching function in `src/<name>.py`. The starters raise
+   `NotImplementedError` until you replace the body.
+3. Run `pytest tests/test_<name>.py -v` to check just that problem, or `pytest`
+   for everything.
+
+Reference implementations are kept separately in `instructor_solutions/` and
+should not be opened during a mock. See `instructor_solutions/README.md` for the
+suggested mock format.

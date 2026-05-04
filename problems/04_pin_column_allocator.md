@@ -65,7 +65,7 @@ Expected output:
 
 ## Constraints
 
-- `1 <= k <= 100_000`
+- `k <= 100_000`
 - `0 <= len(posts) <= 100_000`
 - `1 <= posts[i] <= 100_000`
 

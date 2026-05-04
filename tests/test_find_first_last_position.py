@@ -32,3 +32,17 @@ def test_target_at_edges():
 
 def test_negative_values():
     assert search_range([-5, -3, -3, -3, 0, 2], -3) == [1, 3]
+
+
+def test_target_smaller_than_all():
+    assert search_range([2, 4, 6, 8], 1) == [-1, -1]
+
+
+def test_target_larger_than_all():
+    assert search_range([2, 4, 6, 8], 9) == [-1, -1]
+
+
+def test_two_element_array():
+    assert search_range([1, 2], 1) == [0, 0]
+    assert search_range([1, 2], 2) == [1, 1]
+    assert search_range([1, 1], 1) == [0, 1]

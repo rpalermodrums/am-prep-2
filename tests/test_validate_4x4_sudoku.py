@@ -61,6 +61,16 @@ def test_invalid_cell_value_is_invalid():
     assert is_valid_4x4_sudoku(board) is False
 
 
+def test_zero_is_invalid_cell_value():
+    board = [
+        ["0", ".", ".", "."],
+        [".", ".", ".", "."],
+        [".", ".", ".", "."],
+        [".", ".", ".", "."],
+    ]
+    assert is_valid_4x4_sudoku(board) is False
+
+
 def test_wrong_number_of_rows_is_invalid():
     board = [
         ["1", ".", ".", "4"],
